@@ -2,7 +2,6 @@
 
 An interactive Power BI dashboard for monitoring ticket status, resolution performance, SLA achievement, pending workload, ageing, and ticket distribution across teams and locations.
 
-![DMS Ticket Status Dashboard](ticketdashboard.webp)
 
 ## Project Overview
 
