@@ -56,9 +56,8 @@ The values shown in the screenshot are a snapshot and may change when the underl
 DMS-Ticket-Status-Dashboard/
 ├── README.md
 ├── ABOUT_PROJECT.txt
-├── ticketdashboard.webp
-└── DMS_Ticket_Status_Dashboard.pbix   # Add your Power BI file here
-```
+└── DMS_Ticket_Status_Dashboard.pbix
+ # Add your Power BI file here
 
 ## Business Value
 
