@@ -1,0 +1,100 @@
+DMS TICKET STATUS DASHBOARD – POWER BI PROJECT
+=================================================
+
+PROJECT SUMMARY
+---------------
+The DMS Ticket Status Dashboard is an interactive Power BI report created to monitor
+operational support tickets. It provides a consolidated view of ticket volume, ticket
+closure, pending workload, SLA performance, application issue categories, priority,
+ageing, agent-wise status, and location-wise ticket distribution.
+
+PROJECT OBJECTIVE
+-----------------
+The objective is to help operations teams understand the current ticket position,
+monitor resolution performance, identify SLA violations, find recurring issues,
+and focus on pending tickets that need attention.
+
+DASHBOARD FEATURES
+------------------
+1. KPI Summary
+   - Total Tickets
+   - Closed/Resolved Tickets
+   - Pending/Open Tickets
+   - SLA Achieved Percentage
+   - SLA Violated Percentage
+   - Last Record Date
+
+2. Interactive Filters
+   - Distributor Name
+   - Sales Office
+   - Year
+   - Month
+   - Day
+
+3. Monthly Ticket Trend
+   - Compares Open/Pending and Resolved/Closed ticket counts by month.
+
+4. Ticket Status Analysis
+   - Shows the distribution of Closed and Resolved tickets.
+
+5. Application Sub-Category Analysis
+   - Displays common ticket categories for closed and pending tickets.
+   - Examples visible in the report include Tally Sync Issue, Purchase Invoice
+     Integration, Reinstallation, Data Mismatch, and Busy Sync Issue.
+
+6. Priority Analysis
+   - Shows the distribution of resolved tickets by priority.
+
+7. Open Ticket Ageing
+   - Displays the ageing of open/pending tickets.
+
+8. Agent and Status Analysis
+   - Compares ticket counts by agent and status group.
+
+9. Unresolved Ticket Analysis
+   - Shows pending tickets by status.
+
+10. Location Analysis
+    - Displays ticket counts by state and a map-based location view.
+
+TOOLS AND TECHNOLOGIES
+----------------------
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data visualization
+- Interactive slicers and report visuals
+
+KEY BUSINESS BENEFITS
+---------------------
+- Helps monitor ticket backlog and closure progress.
+- Makes SLA performance easier to track.
+- Highlights recurring application and synchronization issues.
+- Helps identify pending tickets by status, agent, priority, and ageing.
+- Supports location-wise and month-wise operational analysis.
+- Helps teams prioritize follow-ups and improve ticket management.
+
+HOW TO OPEN
+-----------
+1. Download the Power BI .pbix file from this repository.
+2. Open it using Microsoft Power BI Desktop.
+3. Refresh the report if the required data source is available and configured.
+4. Use the slicers to explore the report.
+
+PROJECT FILES
+-------------
+README.md                         - GitHub project documentation
+ABOUT_PROJECT.txt                 - Plain-text project description
+ticketdashboard.webp              - Dashboard screenshot preview
+DMS_Ticket_Status_Dashboard.pbix  - Add your Power BI report file
+
+DATA PRIVACY
+------------
+Before publishing the project, make sure the PBIX file and supporting files do not
+contain confidential business, customer, distributor, or employee information.
+Use anonymized or sample data if the original data is confidential.
+
+AUTHOR
+------
+Vikas Joshi
+Data Analyst | Power BI | SQL | Excel
